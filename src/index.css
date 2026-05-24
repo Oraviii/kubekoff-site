@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background: #08111F;
+  }
+
+  body {
+    min-width: 320px;
+    margin: 0;
+    background: #08111F;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
